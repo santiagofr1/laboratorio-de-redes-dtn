@@ -1,0 +1,59 @@
+# Prototipo DTN: tres nodos en línea, A y C nunca comparten red.
+#   [nodo-a] --- red_ab (10.10.1.0/24) --- [nodo-b] --- red_bc (10.10.2.0/24) --- [nodo-c]
+# B actúa como nodo intermedio ("data mule" / relevo) con almacenamiento persistente.
+name: dtn-lab
+
+x-nodo: &nodo
+  image: dtn7-node:0.21.0
+  restart: "no"               # no vuelven solos al reiniciar la compu
+  cap_add: [NET_RAW]          # sólo para tcpdump; sin NET_ADMIN
+  volumes:
+    - ./capturas:/capturas
+
+services:
+  nodo-a:
+    <<: *nodo
+    container_name: dtn-a
+    hostname: nodo-a
+    command: >
+      -n nodo-a -W /data -D sled -r epidemic --disable_nd -j 5s -U
+      -C tcp:port=4556
+      -s tcp://10.10.1.20:4556/nodo-b
+      -e incoming
+    networks:
+      red_ab: { ipv4_address: 10.10.1.10 }
+    ports: ["127.0.0.1:3001:3000"]
+
+  nodo-b:
+    <<: *nodo
+    container_name: dtn-b
+    hostname: nodo-b
+    command: >
+      -n nodo-b -W /data -D sled -r epidemic --disable_nd -j 5s -U
+      -C tcp:port=4556
+      -s tcp://10.10.1.10:4556/nodo-a
+      -s tcp://10.10.2.30:4556/nodo-c
+      -e incoming
+    networks:
+      red_ab: { ipv4_address: 10.10.1.20 }
+      red_bc: { ipv4_address: 10.10.2.20 }
+    ports: ["127.0.0.1:3002:3000"]
+
+  nodo-c:
+    <<: *nodo
+    container_name: dtn-c
+    hostname: nodo-c
+    command: >
+      -n nodo-c -W /data -D sled -r epidemic --disable_nd -j 5s -U
+      -C tcp:port=4556
+      -s tcp://10.10.2.20:4556/nodo-b
+      -e incoming
+    networks:
+      red_bc: { ipv4_address: 10.10.2.30 }
+    ports: ["127.0.0.1:3003:3000"]
+
+networks:
+  red_ab:
+    ipam: { config: [ { subnet: 10.10.1.0/24 } ] }
+  red_bc:
+    ipam: { config: [ { subnet: 10.10.2.0/24 } ] }

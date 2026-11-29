@@ -1,0 +1,344 @@
+Frame 1: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 38754, Seq: 1, Ack: 1, Len: 0
+
+Frame 2: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 38754, Dst Port: 4556, Seq: 1, Ack: 2, Len: 0
+
+Frame 3: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 38754, Seq: 2, Ack: 2, Len: 0
+
+Frame 4: 271 bytes on wire (2168 bits), 271 bytes captured (2168 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.10, Dst: 10.10.1.20
+Transmission Control Protocol, Src Port: 46788, Dst Port: 4556, Seq: 1, Ack: 1, Len: 199
+
+Frame 5: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.20, Dst: 10.10.1.10
+Transmission Control Protocol, Src Port: 4556, Dst Port: 46788, Seq: 1, Ack: 200, Len: 18
+
+Frame 6: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.10, Dst: 10.10.1.20
+Transmission Control Protocol, Src Port: 46788, Dst Port: 4556, Seq: 200, Ack: 19, Len: 0
+
+Frame 7: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36404, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 8: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36404, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 9: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36404, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 10: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36414, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 11: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36414, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 12: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 36414, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 13: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54308, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 14: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54308, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 15: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54308, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 16: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54324, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 17: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54324, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 18: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 54324, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 19: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 0, Len: 0
+
+Frame 20: 80 bytes on wire (640 bits), 80 bytes captured (640 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 0, Ack: 1, Len: 0
+
+Frame 21: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 1, Ack: 1, Len: 0
+
+Frame 22: 78 bytes on wire (624 bits), 78 bytes captured (624 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 1, Ack: 1, Len: 6
+DTN TCP Convergence Layer Protocol Version 4
+    Contact Header
+        Protocol Magic: 64746e21
+        Version: 4
+        Contact Flags: 0x00
+            .... ...0 = CAN_TLS: Not set
+
+Frame 23: 78 bytes on wire (624 bits), 78 bytes captured (624 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 1, Ack: 1, Len: 6
+DTN TCP Convergence Layer Protocol Version 4
+    Contact Header
+        Protocol Magic: 64746e21
+        Version: 4
+        Contact Flags: 0x00
+            .... ...0 = CAN_TLS: Not set
+        [Related Header: 22]
+        [Negotiated Use TLS: False]
+
+Frame 24: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 7, Ack: 7, Len: 0
+
+Frame 25: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 7, Ack: 7, Len: 0
+
+Frame 26: 110 bytes on wire (880 bits), 110 bytes captured (880 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 7, Ack: 7, Len: 38
+DTN TCP Convergence Layer Protocol Version 4
+    TCPCLv4 Message: SESS_INIT
+        Message Type: SESS_INIT (0x07)
+        Keepalive Interval: 30s
+        Segment MRU: 64000 octets
+        Transfer MRU: 64000 octets
+        Node ID Length: 13 octets
+        Node ID Data (UTF8): dtn://nodo-b/
+        Extension Items Length: 0 octets
+
+Frame 27: 110 bytes on wire (880 bits), 110 bytes captured (880 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 7, Ack: 7, Len: 38
+DTN TCP Convergence Layer Protocol Version 4
+    TCPCLv4 Message: SESS_INIT
+        Message Type: SESS_INIT (0x07)
+        Keepalive Interval: 30s
+        Segment MRU: 64000 octets
+        Transfer MRU: 64000 octets
+        Node ID Length: 13 octets
+        Node ID Data (UTF8): dtn://nodo-c/
+        Extension Items Length: 0 octets
+        [Related SESS_INIT: 26]
+        [Negotiated Keepalive Interval: 30s]
+
+Frame 28: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 45, Ack: 45, Len: 0
+
+Frame 29: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 45, Ack: 45, Len: 0
+
+Frame 30: 271 bytes on wire (2168 bits), 271 bytes captured (2168 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 45, Ack: 45, Len: 199
+DTN TCP Convergence Layer Protocol Version 4
+    TCPCLv4 Message: XFER_SEGMENT, Xfer ID: 1, Flags: START|END
+        Message Type: XFER_SEGMENT (0x01)
+        Transfer Flags: 0x03, START, END
+            .... ..1. = START: Set
+            .... ...1 = END: Set
+        Transfer ID: 0x0000000000000001
+        Extension Items Length: 0 octets
+        Segment Length: 177 octets
+        Segment Data: 9f88071a00020004008201712f2f6e6f646f2d632f696e636f6d696e678201712f2f6e6f…
+        [Seen Length: 177 octets]
+        [Expert Info (Note/Sequence): XFER_SEGMENT has no related XFER_ACK]
+            [XFER_SEGMENT has no related XFER_ACK]
+            [Severity level: Note]
+            [Group: Sequence]
+DTN Bundle Protocol Version 7, Payload-Size: 56, Blocks: 4, Dst: dtn://nodo-c/incoming, Src: dtn://nodo-a/incoming, Time: 847981046630, Seq: 0
+    Indefinite Array: 9f
+    Primary Block, CRC Type: None
+        Version: 7
+        Bundle Flags: 0x0000000000020004, Request reporting of bundle delivery, Bundle must not be fragmented
+            .... .0.. .... .... .... .... = Request reporting of bundle deletion: Not set
+            .... ..1. .... .... .... .... = Request reporting of bundle delivery: Set
+            .... ...0 .... .... .... .... = Request reporting of bundle forwarding: Not set
+            .... .... .0.. .... .... .... = Request reporting of bundle reception: Not set
+            .... .... .... .... .0.. .... = Status time requested in reports: Not set
+            .... .... .... .... ..0. .... = Acknowledgement by application is requested: Not set
+            .... .... .... .... .... .1.. = Bundle must not be fragmented: Set
+            .... .... .... .... .... ..0. = Payload is an administrative record: Not set
+            .... .... .... .... .... ...0 = Bundle is a fragment: Not set
+        CRC Type: None (0)
+        Destination Endpoint ID: dtn://nodo-c/incoming
+            Scheme Code: dtn (1)
+            DTN SSP: //nodo-c/incoming
+            [Service Name: incoming]
+            [Destination URI: dtn://nodo-c/incoming]
+        Source Node ID: dtn://nodo-a/incoming
+            Scheme Code: dtn (1)
+            DTN SSP: //nodo-a/incoming
+            [Service Name: incoming]
+            [Source URI: dtn://nodo-a/incoming]
+        Report-to Node ID: dtn://nodo-a/incoming
+            Scheme Code: dtn (1)
+            DTN SSP: //nodo-a/incoming
+            [Service Name: incoming]
+            [Report-to URI: dtn://nodo-a/incoming]
+        Creation Timestamp
+            Time: Nov 14, 2026 14:17:26.630000000 UTC
+                DTN Time: 847981046630ms
+                [UTC Time: Nov 14, 2026 14:17:26.630000000 UTC]
+            Sequence Number: 0
+        Lifetime: 3600000ms
+        [Lifetime Expanded: 3600.000000000 seconds]
+        [Expire Time: Nov 14, 2026 15:17:26.630000000 UTC]
+    [Bundle Identity: Source: dtn://nodo-a/incoming, DTN Time: 847981046630, Seq: 0]
+    Canonical Block: Previous Node, Block Num: 3, CRC Type: None
+        Type Code: Previous Node (6)
+        Block Number: 3
+        Block Flags: 0x0000000000000000
+            ...0 .... = Discard block if not processed: Not set
+            .... .0.. = Delete bundle if not processed: Not set
+            .... ..0. = Status bundle if not processed: Not set
+            .... ...0 = Replicate block in fragment: Not set
+        CRC Type: None (0)
+        Block Type-Specific Data: 12 octets
+            Previous Node ID: dtn://nodo-b/
+                Scheme Code: dtn (1)
+                DTN SSP: //nodo-b/
+                [Service Name: ]
+                [Previous URI: dtn://nodo-b/]
+    Canonical Block: Hop Count, Block Num: 2, CRC Type: None
+        Type Code: Hop Count (10)
+        Block Number: 2
+        Block Flags: 0x0000000000000000
+            ...0 .... = Discard block if not processed: Not set
+            .... .0.. = Delete bundle if not processed: Not set
+            .... ..0. = Status bundle if not processed: Not set
+            .... ...0 = Replicate block in fragment: Not set
+        CRC Type: None (0)
+        Block Type-Specific Data: 4 octets
+            Hop Limit: 32
+            Hop Count: 2
+    Canonical Block: Payload, Block Num: 1, CRC Type: None
+        Type Code: Payload (1)
+        Block Number: 1
+        Block Flags: 0x0000000000000000
+            ...0 .... = Discard block if not processed: Not set
+            .... .0.. = Delete bundle if not processed: Not set
+            .... ..0. = Status bundle if not processed: Not set
+            .... ...0 = Replicate block in fragment: Not set
+        CRC Type: None (0)
+        Block Type-Specific Data: 56 octets
+    Indefinite Break: ff
+[Expert Info (Warning/Undecoded): Unknown type code]
+Data (56 bytes)
+
+Frame 31: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 45, Ack: 244, Len: 0
+
+Frame 32: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.30, Dst: 10.10.2.20
+Transmission Control Protocol, Src Port: 4556, Dst Port: 33148, Seq: 45, Ack: 244, Len: 18
+DTN TCP Convergence Layer Protocol Version 4
+    TCPCLv4 Message: XFER_ACK, Xfer ID: 1
+        Message Type: XFER_ACK (0x02)
+        Transfer Flags: 0x00
+            .... ..0. = START: Not set
+            .... ...0 = END: Not set
+            [Expert Info (Error/Sequence): XFER_ACK does not have flags matching XFER_SEGMENT]
+                [XFER_ACK does not have flags matching XFER_SEGMENT]
+                [Severity level: Error]
+                [Group: Sequence]
+        Transfer ID: 0x0000000000000001
+        Acknowledged Length: 177 octets
+        [Related XFER_SEGMENT: 30]
+        [Acknowledgment Time: 0.000083000 seconds]
+        [Related XFER_SEGMENT start: 30]
+        [Time since transfer Start: 0.000083000 seconds]
+
+Frame 33: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.2.20, Dst: 10.10.2.30
+Transmission Control Protocol, Src Port: 33148, Dst Port: 4556, Seq: 244, Ack: 63, Len: 0
+
+Frame 34: 73 bytes on wire (584 bits), 73 bytes captured (584 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.20, Dst: 10.10.1.10
+Transmission Control Protocol, Src Port: 4556, Dst Port: 46788, Seq: 19, Ack: 200, Len: 1
+
+Frame 35: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.10, Dst: 10.10.1.20
+Transmission Control Protocol, Src Port: 46788, Dst Port: 4556, Seq: 200, Ack: 20, Len: 0
+
+Frame 36: 75 bytes on wire (600 bits), 75 bytes captured (600 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.20, Dst: 10.10.1.10
+Transmission Control Protocol, Src Port: 4556, Dst Port: 46788, Seq: 20, Ack: 200, Len: 3
+
+Frame 37: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.10, Dst: 10.10.1.20
+Transmission Control Protocol, Src Port: 46788, Dst Port: 4556, Seq: 200, Ack: 23, Len: 0
+
+Frame 38: 73 bytes on wire (584 bits), 73 bytes captured (584 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.10, Dst: 10.10.1.20
+Transmission Control Protocol, Src Port: 46788, Dst Port: 4556, Seq: 200, Ack: 23, Len: 1
+
+Frame 39: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.20, Dst: 10.10.1.10
+Transmission Control Protocol, Src Port: 4556, Dst Port: 46788, Seq: 23, Ack: 200, Len: 0
+
+Frame 40: 72 bytes on wire (576 bits), 72 bytes captured (576 bits)
+Linux cooked capture v2
+Internet Protocol Version 4, Src: 10.10.1.20, Dst: 10.10.1.10
+Transmission Control Protocol, Src Port: 4556, Dst Port: 46788, Seq: 24, Ack: 201, Len: 0
+

@@ -1,0 +1,121 @@
+
+==> CASO 1 - Entrega extremo a extremo con el camino A-B-C disponible
+Bundle-Id: dtn://nodo-a/incoming-847981039259-0
+Result: Sent 129 bytes
+Time: 2026-11-14T14:17:19.260068941Z
+   (esperando 3s)
+
+==> nodo-c recibe:
+Caso 1: hola desde nodo-a
+
+==> CASO 2 - Disrupción: nodo-c queda fuera de alcance (store-and-forward)
+   nodo-c APAGADO (fuera de alcance)
+Bundle-Id: dtn://nodo-a/incoming-847981046630-0
+Result: Sent 159 bytes
+Time: 2026-11-14T14:17:26.632164814Z
+   (esperando 20s)
+
+==> El bundle queda almacenado en nodo-b (ForwardPending):
+Listing of bundles in store:
+[
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981039259 147",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981046630 177"
+]
+Listing of bundles status in store:
+[
+  "dtn://nodo-a/incoming-847981039259-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981046630-0 {ForwardPending}"
+]
+
+==> Vuelve el contacto B-C
+   nodo-c ENCENDIDO (vuelve el contacto)
+   (esperando 12s)
+
+==> nodo-c recibe:
+Caso 2: enviado mientras nodo-c estaba fuera de alcance
+
+==> CASO 3 - Persistencia: nodo-b se reinicia con un bundle almacenado
+   nodo-c APAGADO (fuera de alcance)
+Bundle-Id: dtn://nodo-a/incoming-847981082208-0
+Result: Sent 144 bytes
+Time: 2026-11-14T14:18:02.209268000Z
+   (esperando 4s)
+
+==> Almacén de nodo-b antes del reinicio:
+Listing of bundles in store:
+[
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981039259 147",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981046630 177",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981082208 162"
+]
+Listing of bundles status in store:
+[
+  "dtn://nodo-a/incoming-847981039259-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981046630-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981082208-0 {ForwardPending}"
+]
+   (esperando 5s)
+
+==> Almacén de nodo-b después del reinicio (backend sled en disco):
+Listing of bundles in store:
+[
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981039259 147",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981046630 177",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981082208 162"
+]
+Listing of bundles status in store:
+[
+  "dtn://nodo-a/incoming-847981039259-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981046630-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981082208-0 {ForwardPending}"
+]
+   nodo-c ENCENDIDO (vuelve el contacto)
+   (esperando 12s)
+
+==> nodo-c recibe:
+Caso 3: sobreviví al reinicio de nodo-b
+
+==> CASO 4 - Expiración: bundle con lifetime de 15 s y enlace caído 30 s
+   nodo-c APAGADO (fuera de alcance)
+Bundle-Id: dtn://nodo-a/incoming-847981116167-0
+Result: Sent 139 bytes
+Time: 2026-11-14T14:18:36.168410670Z
+   (esperando 4s)
+
+==> Almacén de nodo-b (bundle presente):
+Listing of bundles in store:
+[
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981039259 147",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981046630 177",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981082208 162",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981116167 157"
+]
+Listing of bundles status in store:
+[
+  "dtn://nodo-a/incoming-847981039259-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981046630-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981082208-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981116167-0 {ForwardPending}"
+]
+   (esperando 26s)
+
+==> Almacén de nodo-b tras vencer el lifetime (lo eliminó el janitor):
+Listing of bundles in store:
+[
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981039259 147",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981046630 177",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981082208 162",
+  "dtn://nodo-a/incoming dtn://nodo-c/incoming 847981116167 157"
+]
+Listing of bundles status in store:
+[
+  "dtn://nodo-a/incoming-847981039259-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981046630-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981082208-0 {Deleted}",
+  "dtn://nodo-a/incoming-847981116167-0 {Deleted}"
+]
+   nodo-c ENCENDIDO (vuelve el contacto)
+   (esperando 10s)
+
+==> nodo-c recibe:
+   (no hay bundles para nodo-c)

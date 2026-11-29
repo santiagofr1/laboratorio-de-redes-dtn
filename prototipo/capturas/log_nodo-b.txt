@@ -1,0 +1,108 @@
+ 2026-11-14T14:17:13.895Z INFO  dtnd > starting dtnd
+ 2026-11-14T14:17:13.895Z INFO  dtn7::dtnd::daemon > Local Node ID: dtn://nodo-b/
+ 2026-11-14T14:17:13.895Z INFO  dtn7::dtnd::daemon > Work Dir: "/data"
+ 2026-11-14T14:17:13.895Z INFO  dtn7::dtnd::daemon > DB Backend: sled
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Announcement Interval: 2s
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Janitor Interval: 5s
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Peer Timeout: 20s
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Web Port: 3000
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > IPv4: true
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > IPv6: false
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Generate Status Reports: false
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > RoutingAgent: epidemic
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > RoutingOptions: {}
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Adding CLA: TcpConvergenceLayer
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Adding static peer: tcp://10.10.1.10/nodo-a
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Adding static peer: tcp://10.10.2.30/nodo-c
+ 2026-11-14T14:17:13.896Z INFO  dtn7::core         > Registered new application agent for EID: dtn://nodo-b/
+ 2026-11-14T14:17:13.896Z INFO  dtn7::core         > Registered new application agent for EID: dtn://nodo-b/incoming
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Starting convergency layers
+ 2026-11-14T14:17:13.896Z INFO  dtn7::dtnd::daemon > Setup TcpConvergenceLayer(TcpConvergenceLayer { local_addr: "0.0.0.0", local_port: 4556, refuse_existing_bundles: false, tx: Sender { chan: Tx { inner: Chan { tx: Tx { block_tail: 0x6236055688d0, tail_position: 0 }, semaphore: Semaphore { semaphore: Semaphore { permits: 200 }, bound: 200 }, rx_waker: AtomicWaker, tx_count: 1, rx_fields: "..." } } } })
+ 2026-11-14T14:17:19.260Z INFO  dtn7::cla::tcp     > Incoming connection from: 10.10.1.10:46788
+ 2026-11-14T14:17:19.260Z INFO  dtn7::cla::tcp     > Started TCP session for dtn://nodo-a/ @ 10.10.1.10:46788 | refuse existing bundles: false
+ 2026-11-14T14:17:19.302Z INFO  dtn7::core::processing > Received new bundle: dtn://nodo-a/incoming-847981039259-0
+ 2026-11-14T14:17:19.302Z INFO  dtn7::core::processing > Dispatching bundle: dtn://nodo-a/incoming-847981039259-0
+ 2026-11-14T14:17:19.303Z INFO  dtn7::cla::tcp         > Started TCP session for dtn://nodo-c/ @ 10.10.2.30:4556 | refuse existing bundles: false
+ 2026-11-14T14:17:19.303Z INFO  dtn7::cla::tcp         > Transmission time: 5.711µs for 1 bundles in 147 bytes to 10.10.2.30:4556
+ 2026-11-14T14:17:19.343Z INFO  dtn7::core::processing > Sending bundle succeeded: dtn://nodo-a/incoming-847981039259-0 10.10.2.30:4556 tcp in 40.773708ms
+ 2026-11-14T14:17:19.343Z INFO  dtn7                   > Removing bundle dtn://nodo-a/incoming-847981039259-0
+ 2026-11-14T14:17:26.463Z ERROR dtn7::cla::tcp         > Failed parsing package: ReadError(Kind(UnexpectedEof))
+ 2026-11-14T14:17:26.463Z INFO  dtn7::cla::tcp         > Session terminated for dtn://nodo-c/ (10.10.2.30:4556)
+ 2026-11-14T14:17:26.632Z INFO  dtn7::core::processing > Received new bundle: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:26.632Z INFO  dtn7::core::processing > Dispatching bundle: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:29.633Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:17:29.633Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981046630-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001087584s
+ 2026-11-14T14:17:29.633Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:36.899Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:17:36.899Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981046630-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001716692s
+ 2026-11-14T14:17:36.899Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:41.898Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:17:41.898Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981046630-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001345611s
+ 2026-11-14T14:17:41.898Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:46.898Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:17:46.898Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981046630-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.00114414s
+ 2026-11-14T14:17:46.898Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:48.897Z INFO  dtn7::cla::tcp         > Started TCP session for dtn://nodo-c/ @ 10.10.2.30:4556 | refuse existing bundles: false
+ 2026-11-14T14:17:48.897Z INFO  dtn7::cla::tcp         > Transmission time: 8.987µs for 1 bundles in 177 bytes to 10.10.2.30:4556
+ 2026-11-14T14:17:48.938Z INFO  dtn7::core::processing > Sending bundle succeeded: dtn://nodo-a/incoming-847981046630-0 10.10.2.30:4556 tcp in 41.583088ms
+ 2026-11-14T14:17:48.938Z INFO  dtn7                   > Removing bundle dtn://nodo-a/incoming-847981046630-0
+ 2026-11-14T14:17:56.633Z INFO  dtn7::cla::tcp         > Session terminated for dtn://nodo-a/ (10.10.1.10:46788)
+ 2026-11-14T14:18:02.016Z ERROR dtn7::cla::tcp         > Failed parsing package: ReadError(Kind(UnexpectedEof))
+ 2026-11-14T14:18:02.016Z INFO  dtn7::cla::tcp         > Session terminated for dtn://nodo-c/ (10.10.2.30:4556)
+ 2026-11-14T14:18:02.209Z INFO  dtn7::cla::tcp         > Incoming connection from: 10.10.1.10:46900
+ 2026-11-14T14:18:02.209Z INFO  dtn7::cla::tcp         > Started TCP session for dtn://nodo-a/ @ 10.10.1.10:46900 | refuse existing bundles: false
+ 2026-11-14T14:18:02.250Z INFO  dtn7::core::processing > Received new bundle: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:02.250Z INFO  dtn7::core::processing > Dispatching bundle: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:05.251Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:05.251Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981082208-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001237276s
+ 2026-11-14T14:18:05.251Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:11.898Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:11.898Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981082208-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001447233s
+ 2026-11-14T14:18:11.898Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:16.653Z INFO  dtnd > starting dtnd
+ 2026-11-14T14:18:16.653Z INFO  dtn7::dtnd::daemon > Local Node ID: dtn://nodo-b/
+ 2026-11-14T14:18:16.653Z INFO  dtn7::dtnd::daemon > Work Dir: "/data"
+ 2026-11-14T14:18:16.653Z INFO  dtn7::dtnd::daemon > DB Backend: sled
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > Announcement Interval: 2s
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > Janitor Interval: 5s
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > Peer Timeout: 20s
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > Web Port: 3000
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > IPv4: true
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > IPv6: false
+ 2026-11-14T14:18:16.655Z INFO  dtn7::dtnd::daemon > Generate Status Reports: false
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > RoutingAgent: epidemic
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > RoutingOptions: {}
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > Adding CLA: TcpConvergenceLayer
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > Adding static peer: tcp://10.10.1.10/nodo-a
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > Adding static peer: tcp://10.10.2.30/nodo-c
+ 2026-11-14T14:18:16.656Z INFO  dtn7::core         > Registered new application agent for EID: dtn://nodo-b/
+ 2026-11-14T14:18:16.656Z INFO  dtn7::core         > Registered new application agent for EID: dtn://nodo-b/incoming
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > Starting convergency layers
+ 2026-11-14T14:18:16.656Z INFO  dtn7::dtnd::daemon > Setup TcpConvergenceLayer(TcpConvergenceLayer { local_addr: "0.0.0.0", local_port: 4556, refuse_existing_bundles: false, tx: Sender { chan: Tx { inner: Chan { tx: Tx { block_tail: 0x599f323d4ce0, tail_position: 0 }, semaphore: Semaphore { semaphore: Semaphore { permits: 200 }, bound: 200 }, rx_waker: AtomicWaker, tx_count: 1, rx_fields: "..." } } } })
+ 2026-11-14T14:18:19.658Z ERROR dtn7::cla::tcp     > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:19.658Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981082208-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001331234s
+ 2026-11-14T14:18:19.658Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:21.861Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Couldn't connect to 10.10.2.30:4556
+ 2026-11-14T14:18:21.861Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981082208-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 203.659876ms
+ 2026-11-14T14:18:21.861Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:26.657Z INFO  dtn7::cla::tcp         > Started TCP session for dtn://nodo-c/ @ 10.10.2.30:4556 | refuse existing bundles: false
+ 2026-11-14T14:18:26.657Z INFO  dtn7::cla::tcp         > Transmission time: 6.021µs for 1 bundles in 162 bytes to 10.10.2.30:4556
+ 2026-11-14T14:18:26.698Z INFO  dtn7::core::processing > Sending bundle succeeded: dtn://nodo-a/incoming-847981082208-0 10.10.2.30:4556 tcp in 41.026446ms
+ 2026-11-14T14:18:26.698Z INFO  dtn7                   > Removing bundle dtn://nodo-a/incoming-847981082208-0
+ 2026-11-14T14:18:35.984Z ERROR dtn7::cla::tcp         > Failed parsing package: ReadError(Kind(UnexpectedEof))
+ 2026-11-14T14:18:35.984Z INFO  dtn7::cla::tcp         > Session terminated for dtn://nodo-c/ (10.10.2.30:4556)
+ 2026-11-14T14:18:36.168Z INFO  dtn7::cla::tcp         > Incoming connection from: 10.10.1.10:57684
+ 2026-11-14T14:18:36.168Z INFO  dtn7::cla::tcp         > Started TCP session for dtn://nodo-a/ @ 10.10.1.10:57684 | refuse existing bundles: false
+ 2026-11-14T14:18:36.209Z INFO  dtn7::core::processing > Received new bundle: dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:18:36.209Z INFO  dtn7::core::processing > Dispatching bundle: dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:18:39.211Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:39.211Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981116167-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.001690844s
+ 2026-11-14T14:18:39.211Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:18:44.659Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:44.659Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981116167-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.002119544s
+ 2026-11-14T14:18:44.659Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:18:49.658Z ERROR dtn7::cla::tcp         > Failed to send data to 10.10.2.30:4556: Timeout connecting to 10.10.2.30:4556
+ 2026-11-14T14:18:49.658Z INFO  dtn7::core::processing > Sending bundle dtn://nodo-a/incoming-847981116167-0 via tcp to 10.10.2.30:4556 (dtn://nodo-c/) failed after 3.000980982s
+ 2026-11-14T14:18:49.658Z INFO  dtn7::core::processing > Failed to forward bundle to any CLA: dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:18:51.657Z INFO  dtn7                   > Removing bundle dtn://nodo-a/incoming-847981116167-0
+ 2026-11-14T14:19:06.210Z INFO  dtn7::cla::tcp         > Session terminated for dtn://nodo-a/ (10.10.1.10:57684)

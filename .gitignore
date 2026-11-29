@@ -1,0 +1,22 @@
+# Dependencias de los generadores (se instalan con npm install en fuentes/)
+node_modules/
+package-lock.json
+
+# Capturas y logs que genera la demo (las de referencia están en prototipo/capturas)
+prototipo/capturas/local/
+
+# Restos de herramientas y del sistema
+.claude-flow/
+.claude/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Bloqueos y temporales de LibreOffice / Office
+.~lock.*#
+~$*
+
+# Archivos intermedios de los generadores
+*.tmp
+informe_base.docx
